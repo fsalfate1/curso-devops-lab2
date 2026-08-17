@@ -25,6 +25,27 @@
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
+## Laboratorio 2 - Push, Pull and Run
+
+- **Repositorio GitHub:** https://github.com/fsalfate1/curso-devops-lab2
+- **Imagen DockerHub:** https://hub.docker.com/r/fsalfate/curso-devops-lab2 (tag: `fs`)
+
+### Build y ejecución local
+
+```bash
+docker build -t curso-devops-lab2:fs .
+docker run -d -p 3000:3000 --name curso-devops-lab2 curso-devops-lab2:fs
+```
+
+### Pull desde DockerHub
+
+```bash
+docker pull fsalfate/curso-devops-lab2:fs
+docker run -d -p 3000:3000 --name curso-devops-lab2 fsalfate/curso-devops-lab2:fs
+```
+
+La evidencia de ejecución del contenedor se encuentra en la carpeta [`evidencias/`](./evidencias).
+
 ## Project setup
 
 ```bash
